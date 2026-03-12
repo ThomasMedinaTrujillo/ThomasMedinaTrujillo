@@ -48,6 +48,7 @@ I enjoy building clean, user-centered interfaces and interactive web experiences
 🔍 Focus on usability and clean code
 </p>
 
+![ThomasMedinaTrujillo's Streak](https://github-readme-streak-stats.herokuapp.com/?user=ThomasMedinaTrujillo&theme=vue-dark&hide_border=true)
 ---
 
 <h2 align="left">Let's connect</h2>
